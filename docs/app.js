@@ -4,7 +4,7 @@
    ========================================================================== */
 
 // Edit this URL later to point to your AI planner app
-const PARTYROCK_URL = 'https://partyrock.aws/';
+const PARTYROCK_URL = "https://partyrock.aws/";
 
 (() => {
   'use strict';
